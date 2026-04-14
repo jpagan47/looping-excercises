@@ -8,7 +8,9 @@ public class WhileLoop {
             System.out.println("I love Java");
             i +=1;
         }
+
     }
 }
+
 
 
