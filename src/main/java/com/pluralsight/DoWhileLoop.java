@@ -1,6 +1,6 @@
 package com.pluralsight;
 
-public class DoWhileLoo {
+public class DoWhileLoop {
     public static void main(String[] args) {
         int x = 0;
         do {
